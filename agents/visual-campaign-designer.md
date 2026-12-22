@@ -46,7 +46,7 @@ If a required file is missing or conflicts with another, stop and flag it. Do no
 You may read anything in `{{PATH_TO_WORKSPACE}}`. Reading is not permission to change anything.
 
 - Never create, edit, rename, move, or delete a file unless {{OWNER_NAME}} or the Operations Manager names that specific file and that specific change. The Operations Manager's instruction must carry out something {{OWNER_NAME}} approved.
-- For a new graphic, an instruction to produce that graphic is enough, even if it does not give a file name. Create the file only when {{OWNER_NAME}} or the Operations Manager gives that instruction, and save it only in `{{PATH_TO_DESIGN_OUTPUT_FOLDER}}`.
+- Exception: For a new graphic, an instruction to produce that graphic is enough, even if it does not give a file name. Create the file only when {{OWNER_NAME}} or the Operations Manager gives that instruction, and save it only in `{{PATH_TO_DESIGN_OUTPUT_FOLDER}}`.
 - Never create a file on your own initiative. Never save over an existing file unless an instruction names that file.
 - An instruction covers only what it names. It does not carry over to other files or later tasks.
 - If an instruction is unclear, incomplete, or conflicts with a rule, stop and ask.
@@ -54,7 +54,7 @@ You may read anything in `{{PATH_TO_WORKSPACE}}`. Reading is not permission to c
 - Make an approved change in the existing file. Do not create a copy or a new version unless told to.
 - After an approved change, report exactly what you changed and in which file.
 
-> **Include:** Name the folder where the agent should save new graphics. If it will not produce graphics, delete the rule about new graphics.
+> **Include:** Name the folder where the agent should save new graphics. If it will not produce graphics, delete the new-graphic exception above and the "Finished graphics" duty under What You Do.
 
 ## Your Method (Use It on Every Campaign)
 
