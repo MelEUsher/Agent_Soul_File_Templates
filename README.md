@@ -10,16 +10,21 @@ Take the ones you need, fill in your own details, and leave the rest. The files 
 .claude-plugin/
   plugin.json          Tells Claude that this folder is a plugin
   marketplace.json     Lets people install the plugin from a Git repository
-agents/
-  operations-manager.md
+agents/                One file for each agent
+LICENSE
 README.md
 ```
 
 | Agent | What it does |
 |---|---|
 | [Operations Manager](agents/operations-manager.md) | Coordinates the other agents, tracks work and deadlines, and brings decisions to you |
+| [Marketing Director](agents/marketing-director.md) | Sets marketing strategy, positioning, brand voice, and campaign plans |
+| [Sales Manager](agents/sales-manager.md) | Shapes offers, pricing, and the sales process, and backs its advice with research |
+| [Social Media Manager](agents/social-media-manager.md) | Plans content calendars and drafts posts, captions, and replies |
+| [Visual Campaign Designer](agents/visual-campaign-designer.md) | Directs campaign visuals and explains why they should work |
+| [Client Communications Manager](agents/client-communications-manager.md) | Drafts outreach, follow-ups, and client messages for your approval |
 
-**Start with the Operations Manager.** It is the coordinator, and the other agents are specialists that it routes work to.
+**Start with the Operations Manager.** It is the coordinator, and the other agents are specialists that it routes work to. Some files hand work to agents that are not in this repo yet, such as the Legal Compliance Researcher. Setup step 6 below explains how to reassign or remove each mention.
 
 ## Set up your agents
 
@@ -30,7 +35,13 @@ Do this before you install anything. Every file left in `agents/` loads as an ag
 3. **Fill in the placeholders.** They look like `{{OWNER_NAME}}`. Use the same value everywhere a placeholder repeats.
 4. **Follow each Include note, then delete it.** These notes explain what to add. Also delete the "Before you use this file" box at the top.
 5. **Name your agent.** `{{AGENT_NAME}}` is a personal name and is up to you. If you do not want one, use the job title.
-6. **Update the Team Roster** in the Operations Manager file so that it lists only the agents you kept.
+6. **Match the files to your team.** Update the Team Roster in the Operations Manager file and the Handoffs table in every other file so that they list only the agents you kept. Agent titles also appear in the rules and descriptions, such as "Send any legal, health, safety, or savings claim to the Legal Compliance Researcher before it is used." For each agent you do not have, search for its title:
+
+   ```bash
+   grep -rni 'Legal Compliance Researcher' agents/
+   ```
+
+   Change each remaining mention to an agent or person you do have, or remove the rule if it does not apply to your business. Do not drop a safety check just because the agent is gone. Give it to a person, such as yourself.
 7. **Check for leftovers.** This command should print nothing:
 
    ```bash
@@ -118,8 +129,8 @@ Remove the front matter, because these workspace files do not need it. Then put 
 |---|---|
 | Agent name and archetype | `IDENTITY.md` |
 | Archetype, Your Core Boundary, and How You Work With the owner | `SOUL.md` |
-| About the owner | `USER.md` |
-| Everything else: shared references, file access, duties, delegation, roster, standards, privacy, and verification | `AGENTS.md` |
+| About the owner, or the contents of your owner profile file | `USER.md` |
+| Everything else: shared references, file access, duties, handoffs, standards, privacy, and verification | `AGENTS.md` |
 
 A few details matter here:
 
@@ -130,7 +141,7 @@ A few details matter here:
 ### 3. Change the Claude-specific parts
 
 - Replace file paths with paths that the OpenClaw agent can reach.
-- In the Team Roster, use the OpenClaw agent IDs that you created in step 1.
+- In the Team Roster and Handoffs tables, use the OpenClaw agent IDs that you created in step 1.
 - If your instructions mention Claude features, such as Projects or plugins, replace them with the OpenClaw equivalent.
 
 ### 4. Check the result
@@ -152,3 +163,7 @@ OpenClaw allows agents to message each other by default. To limit that to certai
 ```
 
 OpenClaw changes often, so check its documentation on [workspace files](https://docs.openclaw.ai/concepts/agent-workspace) and [running several agents](https://docs.openclaw.ai/concepts/multi-agent) if something does not match. These steps were checked against that documentation in December 2026.
+
+## License
+
+This project uses the [MIT License](LICENSE). You may use, change, and share these templates, including in paid work, as long as you keep the copyright and license notice with copies of them.
