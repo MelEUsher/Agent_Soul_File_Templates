@@ -1,11 +1,12 @@
 {
   "name": "agent-soul-file-templates",
   "displayName": "Agent Soul File Templates",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Fill-in-the-blank agent templates for a small business, one file per job title.",
   "author": {
     "name": "Melissa Usher",
     "url": "https://github.com/MelEUsher"
   },
-  "repository": "https://github.com/MelEUsher/Agent_Soul_File_Templates"
+  "repository": "https://github.com/MelEUsher/Agent_Soul_File_Templates",
+  "license": "MIT"
 }
