@@ -1,0 +1,154 @@
+# Agent Soul File Templates
+
+These are fill-in-the-blank templates for building your own team of AI agents. Each file defines one agent by job title: what it owns, what it must not do, how it works with you, and who it hands work to.
+
+Take the ones you need, fill in your own details, and leave the rest. The files are written for Claude, and [they can be converted for OpenClaw](#use-these-with-openclaw).
+
+## What's in the repo
+
+```text
+.claude-plugin/
+  plugin.json          Tells Claude that this folder is a plugin
+  marketplace.json     Lets people install the plugin from a Git repository
+agents/
+  operations-manager.md
+README.md
+```
+
+| Agent | What it does |
+|---|---|
+| [Operations Manager](agents/operations-manager.md) | Coordinates the other agents, tracks work and deadlines, and brings decisions to you |
+
+**Start with the Operations Manager.** It is the coordinator, and the other agents are specialists that it routes work to.
+
+## Set up your agents
+
+Do this before you install anything. Every file left in `agents/` loads as an agent, including one that still has blanks in it.
+
+1. **Make a private copy.** Download this repo and put the files in a new private repo or a folder on your computer. Do not fork it, because a fork of a public repo is also public, and your copy will hold information about you and your business.
+2. **Pick your agents.** Delete the files in `agents/` that you do not need.
+3. **Fill in the placeholders.** They look like `{{OWNER_NAME}}`. Use the same value everywhere a placeholder repeats.
+4. **Follow each Include note, then delete it.** These notes explain what to add. Also delete the "Before you use this file" box at the top.
+5. **Name your agent.** `{{AGENT_NAME}}` is a personal name and is up to you. If you do not want one, use the job title.
+6. **Update the Team Roster** in the Operations Manager file so that it lists only the agents you kept.
+7. **Check for leftovers.** This command should print nothing:
+
+   ```bash
+   grep -rnE '\{\{|\*\*Include|Before you use this file' agents/
+   ```
+
+Never put passwords, API keys, or payment numbers in these files.
+
+### The block at the top of each file
+
+Each file starts with a short block called front matter. Claude needs it to recognize the agent:
+
+```yaml
+---
+name: operations-manager
+description: "Operations Manager for Example Co. Use for coordinating the agent team."
+---
+```
+
+- `name` is the ID that Claude uses to call the agent. Keep it lowercase with hyphens.
+- `description` tells Claude when to use the agent, so describe the work and not the personality. Keep the quotation marks around it.
+
+Both fields are required. Claude Code also supports optional fields, such as `tools` and `model`. See the [subagent documentation](https://code.claude.com/docs/en/sub-agents).
+
+## Install in Claude
+
+Plugin agents load in Cowork and Claude Code. Regular Claude chats ignore them.
+
+First, open `.claude-plugin/plugin.json` and change `name`, `description`, `author`, and `repository` to your own. Make `name` lowercase with hyphens. If you plan to install from Git, make the same changes in `marketplace.json`, and use the same plugin name in both files.
+
+### Option 1: Upload it to the Claude app
+
+1. Zip the whole folder, including the hidden `.claude-plugin` folder.
+2. In Claude, go to **Customize > Plugins > Add > Upload plugin** and choose the zip.
+3. Start a new Cowork task and ask Claude which agents it has.
+
+### Option 2: Install it from your Git repository
+
+Run these in your terminal, using your own names:
+
+```bash
+claude plugin marketplace add YOUR_GITHUB_NAME/YOUR_REPO
+claude plugin install YOUR_PLUGIN_NAME@YOUR_MARKETPLACE_NAME
+```
+
+### Option 3: Skip the plugin
+
+For Claude Code, copy the agent files into one of these folders:
+
+- `.claude/agents/` makes them available in one project.
+- `~/.claude/agents/` makes them available in all of your projects.
+
+### Make the Operations Manager your main contact
+
+The Operations Manager works best as the agent you talk to directly.
+
+- **In a Claude Project:** paste everything below the front matter into the Project's instructions.
+- **In Claude Code:** run `claude --agent operations-manager`.
+
+### Check your work
+
+If you have Claude Code, run this from the repo folder before you install:
+
+```bash
+claude plugin validate .
+```
+
+## Use these with OpenClaw
+
+Claude keeps each agent in one file. OpenClaw gives each agent its own folder, called a workspace, and splits the same information across several files. You are moving sections, not rewriting them.
+
+Fill in the placeholders first, then convert one agent at a time.
+
+### 1. Create the agent
+
+```bash
+openclaw agents add operations-manager --workspace ~/.openclaw/workspace-operations-manager --non-interactive
+```
+
+### 2. Move each section to its OpenClaw file
+
+Remove the front matter, because these workspace files do not need it. Then put the sections here, replacing any starter text that is already in the files:
+
+| From the template | OpenClaw file |
+|---|---|
+| Agent name and archetype | `IDENTITY.md` |
+| Archetype, Your Core Boundary, and How You Work With the owner | `SOUL.md` |
+| About the owner | `USER.md` |
+| Everything else: shared references, file access, duties, delegation, roster, standards, privacy, and verification | `AGENTS.md` |
+
+A few details matter here:
+
+- **`AGENTS.md`** holds the operating rules. Add a `## Tools` section if the agent needs notes about your tools.
+- **`USER.md`** has a limit of 4,000 characters by default. Each of the other files has a limit of 20,000, and longer files get cut off.
+- **`MEMORY.md`** is optional. Leave it out at first, and use it later for long-term facts. It loads only in the agent's main private session, so do not put required rules there.
+
+### 3. Change the Claude-specific parts
+
+- Replace file paths with paths that the OpenClaw agent can reach.
+- In the Team Roster, use the OpenClaw agent IDs that you created in step 1.
+- If your instructions mention Claude features, such as Projects or plugins, replace them with the OpenClaw equivalent.
+
+### 4. Check the result
+
+```bash
+openclaw agents list --bindings
+```
+
+OpenClaw allows agents to message each other by default. To limit that to certain agents, set `tools.agentToAgent.allow` in `~/.openclaw/openclaw.json`:
+
+```json5
+{
+  tools: {
+    agentToAgent: {
+      allow: ["operations-manager", "marketing-director"],
+    },
+  },
+}
+```
+
+OpenClaw changes often, so check its documentation on [workspace files](https://docs.openclaw.ai/concepts/agent-workspace) and [running several agents](https://docs.openclaw.ai/concepts/multi-agent) if something does not match. These steps were checked against that documentation in December 2026.

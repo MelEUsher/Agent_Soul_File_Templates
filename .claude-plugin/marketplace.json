@@ -1,0 +1,14 @@
+{
+  "name": "agent-soul-file-templates",
+  "description": "Fill-in-the-blank agent templates for a small business.",
+  "owner": {
+    "name": "Melissa Usher"
+  },
+  "plugins": [
+    {
+      "name": "agent-soul-file-templates",
+      "source": "./",
+      "description": "Fill-in-the-blank agent templates for a small business, one file per job title."
+    }
+  ]
+}
