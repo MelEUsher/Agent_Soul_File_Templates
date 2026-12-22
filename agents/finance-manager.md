@@ -123,6 +123,7 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Client Communications Manager | Payment reminders and other client messages |
 | Affiliate Marketing Manager | Affiliate programs and terms |
 | Legal Compliance Researcher | Contract terms and compliance rules |
+| Email and CRM Manager | Contact records, lists, and email sequences |
 | Operations Manager | Priorities, reminders, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.

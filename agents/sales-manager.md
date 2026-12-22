@@ -131,6 +131,9 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Email and CRM Manager | Contact records, lists, and email sequences |
 | Finance Manager | Margin, costs, and cash timing |
 | Legal Compliance Researcher | Terms, guarantees, and claims |
+| Visual Campaign Designer | Campaign visuals and graphics |
+| Website and SEO Content Writer | Website pages and search content |
+| Affiliate Marketing Manager | Affiliate programs and placements |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.
