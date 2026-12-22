@@ -24,7 +24,7 @@ README.md
 | [Visual Campaign Designer](agents/visual-campaign-designer.md) | Directs campaign visuals and explains why they should work |
 | [Client Communications Manager](agents/client-communications-manager.md) | Drafts outreach, follow-ups, and client messages for your approval |
 | [Email and CRM Manager](agents/email-and-crm-manager.md) | Organizes contacts and lists, and plans and drafts newsletters and email sequences |
-| [Website and SEO Content Writer](agents/website-and-seo-content-writer.md) | Drafts website pages and search content, and reports what people find |
+| [Website and SEO Content Writer](agents/website-and-seo-content-writer.md) | Drafts website pages and search content, and reports how people find the site |
 | [Affiliate Marketing Manager](agents/affiliate-marketing-manager.md) | Vets affiliate programs and drafts placements with disclosures |
 | [Finance Manager](agents/finance-manager.md) | Tracks income, expenses, and cash flow, and checks margins and budgets |
 | [Legal Compliance Researcher](agents/legal-compliance-researcher.md) | Researches rules, reviews claims and terms for risk, and flags what needs a lawyer |

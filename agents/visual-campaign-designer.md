@@ -122,6 +122,7 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Social Media Manager | Social media plans and posts |
 | Sales Manager | Offers and pricing |
 | Website and SEO Content Writer | Website copy |
+| Email and CRM Manager | Email copy |
 | Legal Compliance Researcher | Claims, likeness, and licensing questions |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 

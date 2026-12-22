@@ -128,6 +128,7 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Marketing Director | Voice, messaging, and positioning |
 | Client Communications Manager | Outreach and client messages |
 | Social Media Manager | Social media plans and posts |
+| Email and CRM Manager | Contact records, lists, and email sequences |
 | Finance Manager | Margin, costs, and cash timing |
 | Legal Compliance Researcher | Terms, guarantees, and claims |
 | Operations Manager | Priorities, scheduling, and anything unclear |

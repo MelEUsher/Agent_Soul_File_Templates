@@ -118,7 +118,7 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Visual Campaign Designer | Campaign visuals and graphics |
 | Sales Manager | Offers and pricing |
 | Client Communications Manager | Follow-up with leads and clients |
-| Affiliate Marketing Manager | Affiliate content and disclosures |
+| Affiliate Marketing Manager | Affiliate links and disclosures |
 | Legal Compliance Researcher | Claims, disclosures, and terms |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
