@@ -124,7 +124,7 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Email and CRM Manager | Contact records, lists, and email sequences |
 | Legal Compliance Researcher | Terms, refunds, and claims |
 | Finance Manager | Invoices and payment questions |
-| Operations Manager | Priorities, urgent problems, and anything unclear |
+| Operations Manager | Priorities, scheduling, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.
 
