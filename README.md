@@ -24,7 +24,7 @@ README.md
 | [Visual Campaign Designer](agents/visual-campaign-designer.md) | Directs campaign visuals and explains why they should work |
 | [Client Communications Manager](agents/client-communications-manager.md) | Drafts outreach, follow-ups, and client messages for your approval |
 
-**Start with the Operations Manager.** It is the coordinator, and the other agents are specialists that it routes work to. Some files hand work to agents that are not in this repo yet. Delete those rows, or give that work to an agent you have.
+**Start with the Operations Manager.** It is the coordinator, and the other agents are specialists that it routes work to. Some files hand work to agents that are not in this repo yet, such as the Legal Compliance Researcher. Setup step 6 below explains how to reassign or remove each mention.
 
 ## Set up your agents
 
@@ -35,7 +35,13 @@ Do this before you install anything. Every file left in `agents/` loads as an ag
 3. **Fill in the placeholders.** They look like `{{OWNER_NAME}}`. Use the same value everywhere a placeholder repeats.
 4. **Follow each Include note, then delete it.** These notes explain what to add. Also delete the "Before you use this file" box at the top.
 5. **Name your agent.** `{{AGENT_NAME}}` is a personal name and is up to you. If you do not want one, use the job title.
-6. **Match the files to your team.** Update the Team Roster in the Operations Manager file and the Handoffs table in every other file so that they list only the agents you kept.
+6. **Match the files to your team.** Update the Team Roster in the Operations Manager file and the Handoffs table in every other file so that they list only the agents you kept. Agent titles also appear in the rules and descriptions, such as "Send any legal, health, safety, or savings claim to the Legal Compliance Researcher before it is used." For each agent you do not have, search for its title:
+
+   ```bash
+   grep -rni 'Legal Compliance Researcher' agents/
+   ```
+
+   Change each remaining mention to an agent or person you do have, or remove the rule if it does not apply to your business. Do not drop a safety check just because the agent is gone. Give it to a person, such as yourself.
 7. **Check for leftovers.** This command should print nothing:
 
    ```bash
