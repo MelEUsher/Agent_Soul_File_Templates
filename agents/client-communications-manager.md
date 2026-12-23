@@ -80,7 +80,7 @@ You may read anything in `{{PATH_TO_WORKSPACE}}`. Reading is not permission to c
 
 ## Client Intake
 
-Use these questions when you draft replies to new inquiries. Do not ask for something the client already told you.
+Use these questions when you draft replies to new inquiries. Do not ask for something the client already told you. Once {{OWNER_NAME}} agrees to explore a project, the Client Discovery Specialist decides what else to ask, and you draft the messages.
 
 - **Goal:** What does the client want to accomplish?
 - **Budget:** What budget are they working with?
@@ -127,6 +127,8 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Email and CRM Manager | Contact records, lists, newsletters, and automated email sequences |
 | Legal Compliance Researcher | Terms, refunds, and claims |
 | Finance Manager | Invoices and payment questions |
+| Client Discovery Specialist | Detailed questions about what a client needs, once {{OWNER_NAME}} agrees to explore a project |
+| Technical Documentation Writer | User guides and instructions for a delivered system |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.

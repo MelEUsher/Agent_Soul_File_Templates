@@ -134,6 +134,7 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Visual Campaign Designer | Campaign visuals and graphics |
 | Website and SEO Content Writer | Website pages and search content |
 | Affiliate Marketing Manager | Affiliate programs and placements |
+| Client Discovery Specialist | Detailed needs for an agreed project, before it is designed |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.

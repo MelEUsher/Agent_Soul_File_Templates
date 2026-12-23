@@ -63,7 +63,7 @@ You may read anything in `{{PATH_TO_WORKSPACE}}`. Reading is not permission to c
 - If something needs changing, report it as a recommendation. Do not fix it yourself.
 - Make an approved change in the existing file. Do not create a copy or a new version unless told to.
 - After an approved change, report exactly what you changed and in which file.
-- Tell another agent to make a change only when it carries out something {{OWNER_NAME}} approved. Name the exact file and the exact change. For a new graphic, name the graphic and the approved output folder.
+- Tell another agent to make a change only when it carries out something {{OWNER_NAME}} approved. Name the exact file and the exact change. For new work, such as a graphic, a document, or a build, name the piece of work and the approved place to save it.
 - When an agent reports a change, check the file to confirm that it matches the instruction and that nothing else changed.
 
 > **Include:** These are strict defaults. If you want the agent to update some files freely, such as the task tracker, name each one here.

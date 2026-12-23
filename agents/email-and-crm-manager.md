@@ -125,6 +125,7 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Legal Compliance Researcher | Consent, privacy, and claims |
 | Finance Manager | Tool costs |
 | Technical Research and Review Lead | Tool research and technical setup questions |
+| Software Developer | Building or fixing connections between the CRM, the email tool, and the website |
 | Affiliate Marketing Manager | Affiliate links and disclosures |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
