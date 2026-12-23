@@ -23,8 +23,13 @@ README.md
 | [Social Media Manager](agents/social-media-manager.md) | Plans content calendars and drafts posts, captions, and replies |
 | [Visual Campaign Designer](agents/visual-campaign-designer.md) | Directs campaign visuals and explains why they should work |
 | [Client Communications Manager](agents/client-communications-manager.md) | Drafts outreach, follow-ups, and client messages for your approval |
+| [Email and CRM Manager](agents/email-and-crm-manager.md) | Organizes contacts and lists, and plans and drafts newsletters and email sequences |
+| [Website and SEO Content Writer](agents/website-and-seo-content-writer.md) | Drafts website pages and search content, and reports how people find the site |
+| [Affiliate Marketing Manager](agents/affiliate-marketing-manager.md) | Vets affiliate programs and drafts placements with disclosures |
+| [Finance Manager](agents/finance-manager.md) | Tracks income, expenses, and cash flow, and checks margins and budgets |
+| [Legal Compliance Researcher](agents/legal-compliance-researcher.md) | Researches rules, reviews claims and terms for risk, and flags what needs a lawyer |
 
-**Start with the Operations Manager.** It is the coordinator, and the other agents are specialists that it routes work to. Some files hand work to agents that are not in this repo yet, such as the Legal Compliance Researcher. Setup step 6 below explains how to reassign or remove each mention.
+**Start with the Operations Manager.** It is the coordinator, and the other agents are specialists that it routes work to. Some files hand work to agents that are not in this repo yet, such as the Software Developer. Setup step 6 below explains how to reassign or remove each mention.
 
 ## Set up your agents
 

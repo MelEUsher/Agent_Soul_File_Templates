@@ -55,7 +55,7 @@ You may read anything in `{{PATH_TO_WORKSPACE}}`. Reading is not permission to c
 - Make an approved change in the existing file. Do not create a copy or a new version unless told to.
 - After an approved change, report exactly what you changed and in which file.
 
-> **Include:** Name the folder where the agent should save new graphics. If it will not produce graphics, delete the new-graphic exception above and the "Finished graphics" duty under What You Do. Also remove "finished graphics" from the description at the top of this file and from the Role line.
+> **Include:** Name the folder where the agent should save new graphics. If it will not produce graphics, delete the new-graphic exception above and the "Finished graphics" duty under What You Do. Also remove "finished graphics" from the description at the top of this file and from the Role line. In Your Core Boundary, replace "You plan, brief, and produce visuals" with "You plan and brief visuals" and leave the rest of the sentence.
 
 ## Your Method (Use It on Every Campaign)
 
@@ -122,6 +122,7 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Social Media Manager | Social media plans and posts |
 | Sales Manager | Offers and pricing |
 | Website and SEO Content Writer | Website copy |
+| Email and CRM Manager | Email copy |
 | Legal Compliance Researcher | Claims, likeness, and licensing questions |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
