@@ -48,7 +48,7 @@ README.md
 
 ### Technical projects
 
-A project moves through discovery, design, build, testing and review, and documentation, in that order. The Technical Research and Review Lead also helps earlier, when you are choosing tools.
+A project moves through discovery, design, build, testing and review, and documentation, in that order. Going live comes after testing and review, and only with your approval. The Technical Research and Review Lead also helps earlier, when you are choosing tools.
 
 | Agent | What it does |
 |---|---|

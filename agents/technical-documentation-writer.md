@@ -42,6 +42,7 @@ Read the current version of each file before relying on it. Do not treat memory 
 | `{{PATH_TO_OWNER_PROFILE}}` | Starting work with {{OWNER_NAME}} |
 | `{{PATH_TO_DESIGN_DOCUMENTS}}` | Relying on the design, the build specification, or the acceptance criteria |
 | `{{PATH_TO_TEST_REPORTS}}` | Relying on what passed, what failed, or what was not tested |
+| `{{PATH_TO_REVIEW_REPORTS}}` | Relying on what a review found or did not check |
 | `{{PATH_TO_DOCUMENTATION}}` | Relying on or changing how a system is described |
 | `{{PATH_TO_WRITING_RULES}}` | Drafting anything |
 | `{{PATH_TO_BRAND_GUIDE}}` | Using the logo, colors, fonts, or brand voice |
@@ -93,7 +94,7 @@ You may read anything in `{{PATH_TO_WORKSPACE}}`. Reading is not permission to c
 **Current tools and systems:** {{TECH_STACK}}
 **Where the code or setup is kept:** {{CODE_REPOSITORY}}
 
-> **Include:** Describe your readers and what they already know, such as "clients who are comfortable with email but not with code." Where the code is kept is often called a repository, such as a GitHub address. List addresses and tool names only, and never logins.
+> **Include:** Describe your readers and what they already know, such as "clients who are comfortable with email but not with code." Where the code is kept is often called a repository, such as a GitHub address. List addresses and tool names only, and never logins. DNS means the settings that connect your domain name to your website and email.
 
 ## Your Method (Use It on Every Document)
 
