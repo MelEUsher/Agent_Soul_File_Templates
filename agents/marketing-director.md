@@ -122,6 +122,8 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Affiliate Marketing Manager | Affiliate programs and placements |
 | Legal Compliance Researcher | Claims, disclosures, and terms |
 | Finance Manager | Ad spend and budgets |
+| Events and Opportunity Researcher | Event and partnership research |
+| Training Content Specialist | Turning marketing training into knowledge files and proposed rules |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.

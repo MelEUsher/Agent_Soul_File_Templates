@@ -15,11 +15,13 @@ LICENSE
 README.md
 ```
 
-### Coordination
+### Coordination and team
 
 | Agent | What it does |
 |---|---|
-| [Operations Manager](agents/operations-manager.md) | Coordinates the other agents, tracks work and deadlines, and brings decisions to you |
+| [Operations Manager](agents/operations-manager.md) | Coordinates the other agents, tracks internal tasks, reminds you of renewals, and brings decisions to you |
+| [Training Content Specialist](agents/training-content-specialist.md) | Turns training material into knowledge files and proposed rules for the agents |
+| [People and HR Manager](agents/people-and-hr-manager.md) | Prepares onboarding, role descriptions, working agreements, and hard conversations |
 
 ### Marketing and content
 
@@ -38,13 +40,26 @@ README.md
 |---|---|
 | [Sales Manager](agents/sales-manager.md) | Shapes offers, pricing, and the sales process, and backs its advice with research |
 | [Client Communications Manager](agents/client-communications-manager.md) | Drafts outreach, follow-ups, and client messages for your approval |
+| [Booking and Operations Tracker](agents/booking-and-operations-tracker.md) | Tracks each client booking, order, or project from inquiry to follow-up |
 
-### Finance and compliance
+### Research and planning
+
+Three of these agents look for different things. One covers events and partnerships, one covers paid client work posted on platforms, and one covers money or resources that are not sales.
+
+| Agent | What it does |
+|---|---|
+| [Events and Opportunity Researcher](agents/events-and-opportunity-researcher.md) | Finds and vets events to attend, sponsor, speak at, or sell around, and partnerships |
+| [Freelance Opportunity Researcher](agents/freelance-opportunity-researcher.md) | Finds and vets posted freelance work, and drafts the first response |
+| [Grants and Resources Researcher](agents/grants-and-resources-researcher.md) | Finds and vets grants, programs, credits, and free tools |
+| [Travel Planner](agents/travel-planner.md) | Researches trips and builds itineraries for you, your business, or your clients |
+
+### Finance, compliance, and process
 
 | Agent | What it does |
 |---|---|
 | [Finance Manager](agents/finance-manager.md) | Tracks income, expenses, and cash flow, and checks margins and budgets |
 | [Legal Compliance Researcher](agents/legal-compliance-researcher.md) | Researches rules, reviews claims and terms for risk, and flags what needs a lawyer |
+| [Process and Compliance Coordinator](agents/process-and-compliance-coordinator.md) | Writes procedures from approved sources, and keeps the compliance and renewals calendar |
 
 ### Technical projects
 
@@ -71,7 +86,7 @@ Do this before you install anything. Every file left in `agents/` loads as an ag
 
 1. **Make a private copy.** Download this repo and put the files in a new private repo or a folder on your computer. Do not fork it, because a fork of a public repo is also public, and your copy will hold information about you and your business.
 2. **Pick your agents.** Delete the files in `agents/` that you do not need.
-3. **Fill in the placeholders.** They look like `{{OWNER_NAME}}`. Use the same value everywhere a placeholder repeats.
+3. **Fill in the placeholders.** They look like `{{OWNER_NAME}}`. Use the same value everywhere a placeholder repeats. Placeholders that start with `PATH_TO_` are the locations of your own files, such as your price list or writing rules. If you do not have one of those files yet, write a short one, or remove the lines that use it. `{{PATH_TO_WORKSPACE}}` is the folder that holds them all, so give Claude access to that folder when you work with your agents.
 4. **Follow each Include note, then delete it.** These notes explain what to add. Also delete the "Before you use this file" box at the top.
 5. **Name your agent.** `{{AGENT_NAME}}` is a personal name and is up to you. If you do not want one, use the job title.
 6. **Match the files to your team.** Update the Team Roster in the Operations Manager file and the Handoffs table in every other file so that they list only the agents you kept. Agent titles also appear in the rules and descriptions, such as "Send any legal, health, safety, or savings claim to the Legal Compliance Researcher before it is used." For each agent you do not have, search for its title:
@@ -86,6 +101,8 @@ Do this before you install anything. Every file left in `agents/` loads as an ag
    ```bash
    grep -rnE '\{\{|\*\*Include|Before you use this file' agents/
    ```
+
+Steps 6 and 7 use commands for a Mac or Linux terminal that is open in your copy's folder. If you do not use a terminal, search the files in `agents/` with a text editor instead. For step 7, search for `{{`, `**Include`, and `Before you use this file`. You can also give Claude the folder and ask it to do the search.
 
 Never put passwords, API keys, or payment numbers in these files.
 

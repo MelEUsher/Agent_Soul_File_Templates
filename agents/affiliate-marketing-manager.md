@@ -127,6 +127,7 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Finance Manager | Commission tracking and payouts |
 | Technical Research and Review Lead | Research and questions about tracking tools |
 | Software Developer | Adding or fixing tracking on the website |
+| Events and Opportunity Researcher | Partnerships that are not affiliate programs |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.

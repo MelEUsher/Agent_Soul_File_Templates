@@ -128,6 +128,7 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Affiliate Marketing Manager | Affiliate programs, links, and disclosures |
 | Finance Manager | Tool and running costs |
 | Legal Compliance Researcher | Privacy, data, and license questions |
+| Grants and Resources Researcher | Credits, discounts, and free programs |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.

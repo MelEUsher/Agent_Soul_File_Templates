@@ -125,6 +125,8 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Technical Research and Review Lead | Security and reliability concerns |
 | Client Communications Manager | Messages that deliver or explain a document to a client |
 | Legal Compliance Researcher | Claims about security, privacy, or legal requirements |
+| Process and Compliance Coordinator | Business procedures that are not about a delivered system |
+| Training Content Specialist | Turning training material into knowledge files for agents |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.
