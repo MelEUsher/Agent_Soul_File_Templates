@@ -124,6 +124,8 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Affiliate Marketing Manager | Affiliate programs and terms |
 | Legal Compliance Researcher | Contract terms and compliance rules |
 | Email and CRM Manager | Contact records, lists, and email sequences |
+| Systems Architect | System design and build specifications |
+| Technical Research and Review Lead | Tool research and comparisons |
 | Operations Manager | Priorities, reminders, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.

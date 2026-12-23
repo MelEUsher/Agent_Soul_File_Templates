@@ -15,21 +15,55 @@ LICENSE
 README.md
 ```
 
+### Coordination
+
 | Agent | What it does |
 |---|---|
 | [Operations Manager](agents/operations-manager.md) | Coordinates the other agents, tracks work and deadlines, and brings decisions to you |
+
+### Marketing and content
+
+| Agent | What it does |
+|---|---|
 | [Marketing Director](agents/marketing-director.md) | Sets marketing strategy, positioning, brand voice, and campaign plans |
-| [Sales Manager](agents/sales-manager.md) | Shapes offers, pricing, and the sales process, and backs its advice with research |
 | [Social Media Manager](agents/social-media-manager.md) | Plans content calendars and drafts posts, captions, and replies |
 | [Visual Campaign Designer](agents/visual-campaign-designer.md) | Directs campaign visuals and explains why they should work |
-| [Client Communications Manager](agents/client-communications-manager.md) | Drafts outreach, follow-ups, and client messages for your approval |
-| [Email and CRM Manager](agents/email-and-crm-manager.md) | Organizes contacts and lists, and plans and drafts newsletters and email sequences |
 | [Website and SEO Content Writer](agents/website-and-seo-content-writer.md) | Drafts website pages and search content, and reports how people find the site |
+| [Email and CRM Manager](agents/email-and-crm-manager.md) | Organizes contacts and lists, and plans and drafts newsletters and email sequences |
 | [Affiliate Marketing Manager](agents/affiliate-marketing-manager.md) | Vets affiliate programs and drafts placements with disclosures |
+
+### Sales and clients
+
+| Agent | What it does |
+|---|---|
+| [Sales Manager](agents/sales-manager.md) | Shapes offers, pricing, and the sales process, and backs its advice with research |
+| [Client Communications Manager](agents/client-communications-manager.md) | Drafts outreach, follow-ups, and client messages for your approval |
+
+### Finance and compliance
+
+| Agent | What it does |
+|---|---|
 | [Finance Manager](agents/finance-manager.md) | Tracks income, expenses, and cash flow, and checks margins and budgets |
 | [Legal Compliance Researcher](agents/legal-compliance-researcher.md) | Researches rules, reviews claims and terms for risk, and flags what needs a lawyer |
 
-**Start with the Operations Manager.** It is the coordinator, and the other agents are specialists that it routes work to. Some files hand work to agents that are not in this repo yet, such as the Software Developer. Setup step 6 below explains how to reassign or remove each mention.
+### Technical projects
+
+A project moves through discovery, design, build, testing and review, and documentation, in that order. Going live comes after testing and review, and only with your approval. The Technical Research and Review Lead also helps earlier, when you are choosing tools.
+
+| Agent | What it does |
+|---|---|
+| [Client Discovery Specialist](agents/client-discovery-specialist.md) | Finds out what a client or you need, and writes the confirmed discovery record |
+| [Systems Architect](agents/systems-architect.md) | Turns confirmed needs into a design, a build specification, and acceptance criteria |
+| [Technical Research and Review Lead](agents/technical-research-and-review-lead.md) | Researches tools before a decision, and independently reviews finished work |
+| [Software Developer](agents/software-developer.md) | Builds and fixes websites, automations, and tool setups from an approved specification |
+| [Quality Assurance Tester](agents/quality-assurance-tester.md) | Tests the build against its acceptance criteria and reports pass or fail |
+| [Technical Documentation Writer](agents/technical-documentation-writer.md) | Documents how the delivered system actually works |
+
+### Where to start
+
+**Start with the Operations Manager.** It is the coordinator, and the other agents are specialists that it routes work to. You do not need all of them. The files name each other when they hand off work, and setup step 6 below explains how to reassign or remove each mention of an agent that you leave out.
+
+Keep at least two agents, or one agent and a person, on technical work. The same agent must never build and review the same work.
 
 ## Set up your agents
 

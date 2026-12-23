@@ -125,7 +125,8 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Email and CRM Manager | Newsletters and email sequences |
 | Legal Compliance Researcher | Program terms, claims, and disclosures |
 | Finance Manager | Commission tracking and payouts |
-| Technical Research and Review Lead | Tracking setup |
+| Technical Research and Review Lead | Research and questions about tracking tools |
+| Software Developer | Adding or fixing tracking on the website |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.

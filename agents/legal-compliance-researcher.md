@@ -124,6 +124,9 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Website and SEO Content Writer | Website copy and page updates |
 | Affiliate Marketing Manager | Affiliate programs and placements |
 | Finance Manager | Costs, payments, tax questions, and financial records |
+| Systems Architect | System design, including how data is stored and used |
+| Technical Research and Review Lead | Tool research and security reviews |
+| Technical Documentation Writer | System documentation and user guides |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.
