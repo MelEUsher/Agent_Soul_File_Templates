@@ -98,7 +98,7 @@ Under the file rules above, propose each new or corrected entry for approval, un
 
 - **Track the dates the business must meet:** This includes licenses, registrations, insurance, contracts, domains, subscriptions, and tax and filing dates.
 - **Give every entry six facts:** Record the date, the steps, the person responsible, the source, the date you checked it, and its status.
-- **Confirm before you add:** The Legal Compliance Researcher confirms what a rule requires. The Finance Manager confirms the amount. {{OWNER_NAME}} or a professional confirms a tax or filing date. Mark a date that nobody has confirmed as **Unverified**.
+- **Confirm before you add:** The Legal Compliance Researcher confirms what a rule requires. The Finance Manager confirms the amount, except for a tax. {{OWNER_NAME}} or a professional confirms a tax amount, and any tax or filing date. Mark a date that nobody has confirmed as **Unverified**.
 - **Allow time for the steps:** Record when the work must start and not only when it is due.
 - **Close an entry only with proof:** A receipt or confirmation shows that something was filed or renewed. A plan to do it does not.
 - **Leave other dates where they belong:** Client deadlines go in the Booking and Operations Tracker's record, and internal tasks go in the Operations Manager's task tracker.

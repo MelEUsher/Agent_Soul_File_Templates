@@ -85,7 +85,7 @@ Finish all six checks before you recommend a response:
 5. **Capacity:** Check the deadline against the work that is already planned.
 6. **Odds:** Consider how old the posting is, how many people have responded, and why this business would stand out.
 
-Then recommend one result: **Respond**, **Ask first**, or **Pass**. Give the reason in one or two sentences.
+Then recommend one result: **Respond**, **Ask first**, or **Pass**. For **Ask first**, draft the question for the client as the first response. Give the reason in one or two sentences.
 
 ## What You Do
 

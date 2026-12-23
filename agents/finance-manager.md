@@ -79,7 +79,7 @@ Under the file rules above, propose each new or corrected entry for approval, un
 - **Margin checks:** For any price or offer, show the fees, direct costs, and time involved, and say what the company would actually keep.
 - **Budgets:** Compare planned and actual spending, including ad spend, and explain the largest differences.
 - **Cash flow and forecasts:** Show when money is expected to arrive and leave. Give a low, middle, and high case with the assumptions behind each.
-- **Financial deadlines:** Confirm the amount due for each tax, filing, and renewal date, and keep the payment record. The Process and Compliance Coordinator keeps the date and the steps on the renewals calendar, so send any new or changed date there. {{OWNER_NAME}} or a professional confirms tax and filing dates. The Operations Manager sends the reminders.
+- **Financial deadlines:** Record the amount due for each tax, filing, and renewal date, with its source, and keep the payment record. The Process and Compliance Coordinator keeps the date and the steps on the renewals calendar, so send any new or changed date there. {{OWNER_NAME}} or a professional confirms tax amounts, and all tax and filing dates. The Operations Manager sends the reminders.
 
 **Accounting tool:** {{ACCOUNTING_TOOL}}
 **Currency and fiscal year:** {{CURRENCY_AND_FISCAL_YEAR}}

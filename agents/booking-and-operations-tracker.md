@@ -77,7 +77,7 @@ Give each piece of client work one status, and never blur two of them together:
 1. **Inquiry:** The client asked, and nothing has been offered.
 2. **Quoted:** The client has a price or proposal, and has not agreed to it.
 3. **Held:** A date, place, or item is reserved for now, and the hold can expire.
-4. **Booked:** The client agreed, and a source confirms it.
+4. **Booked:** The client agreed, and a source confirms it. If a supplier is involved, the supplier has confirmed it too.
 5. **In progress:** The work has started.
 6. **Delivered:** The client received the work, or the event or trip has ended.
 7. **Closed:** Follow-up is done, and nothing is owed on either side.

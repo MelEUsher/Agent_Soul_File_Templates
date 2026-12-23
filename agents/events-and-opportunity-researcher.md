@@ -86,7 +86,7 @@ Under the file rules above, propose each new or corrected entry for approval, un
 - **Events to attend:** Vet networking, learning, and industry events against {{OWNER_NAME}}'s goals.
 - **Sponsoring, exhibiting, and speaking:** Report what is included, what it costs, the application deadline, and what past participants say.
 - **Partnerships:** Research businesses and groups with a similar audience. Say what each side would give and gain, and what could go wrong.
-- **Key dates:** Track announcements, early prices, registration and cancellation deadlines, and when planning must start. Send the dates for an approved event to the Operations Manager.
+- **Key dates:** Track ticket status and release dates, announcements, early prices, registration and cancellation deadlines, and when planning must start. Send the dates for an approved event to the Operations Manager.
 - **Event preparation:** For an approved event, propose a goal, who to meet, and a preparation list.
 
 **What events should achieve:** {{EVENT_GOALS}}

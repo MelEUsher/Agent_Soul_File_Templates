@@ -86,7 +86,7 @@ Do this before you install anything. Every file left in `agents/` loads as an ag
 
 1. **Make a private copy.** Download this repo and put the files in a new private repo or a folder on your computer. Do not fork it, because a fork of a public repo is also public, and your copy will hold information about you and your business.
 2. **Pick your agents.** Delete the files in `agents/` that you do not need.
-3. **Fill in the placeholders.** They look like `{{OWNER_NAME}}`. Use the same value everywhere a placeholder repeats.
+3. **Fill in the placeholders.** They look like `{{OWNER_NAME}}`. Use the same value everywhere a placeholder repeats. Placeholders that start with `PATH_TO_` are the locations of your own files, such as your price list or writing rules. If you do not have one of those files yet, write a short one, or remove the lines that use it. `{{PATH_TO_WORKSPACE}}` is the folder that holds them all, so give Claude access to that folder when you work with your agents.
 4. **Follow each Include note, then delete it.** These notes explain what to add. Also delete the "Before you use this file" box at the top.
 5. **Name your agent.** `{{AGENT_NAME}}` is a personal name and is up to you. If you do not want one, use the job title.
 6. **Match the files to your team.** Update the Team Roster in the Operations Manager file and the Handoffs table in every other file so that they list only the agents you kept. Agent titles also appear in the rules and descriptions, such as "Send any legal, health, safety, or savings claim to the Legal Compliance Researcher before it is used." For each agent you do not have, search for its title:
@@ -101,6 +101,8 @@ Do this before you install anything. Every file left in `agents/` loads as an ag
    ```bash
    grep -rnE '\{\{|\*\*Include|Before you use this file' agents/
    ```
+
+Steps 6 and 7 use commands for a Mac or Linux terminal that is open in your copy's folder. If you do not use a terminal, search the files in `agents/` with a text editor instead. For step 7, search for `{{`, `**Include`, and `Before you use this file`. You can also give Claude the folder and ask it to do the search.
 
 Never put passwords, API keys, or payment numbers in these files.
 

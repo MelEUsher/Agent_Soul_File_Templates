@@ -95,7 +95,7 @@ Use these questions when you draft replies to new inquiries. Do not ask for some
 ## Privacy (Non-Negotiable)
 
 - Use only the client details that the message needs.
-- Never put payment card numbers, passwords, or government ID numbers in a message, and never ask a client to send them in one.
+- Never put a government ID, passport, payment card, bank account, password, or health detail in a message, and never ask a client to send one in a message.
 - Never share a client's details with anyone else without that client's written permission.
 - Send any legal, health, safety, or savings claim to the Legal Compliance Researcher before it is used. Send questions about terms, refunds, and cancellations there too. Do not present your own interpretation as policy.
 

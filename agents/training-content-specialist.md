@@ -79,7 +79,7 @@ You may read anything in `{{PATH_TO_WORKSPACE}}`. Reading is not permission to c
 4. **Extract facts:** Collect the facts for each topic, and note where each one appears in the source.
 5. **Extract rules:** Find each statement that says must, should, always, or never. Rewrite it as one clear instruction.
 6. **Compare:** Check what the library already says. If an approved file covers the topic, list the proposed changes in your report and wait for an instruction.
-7. **Write:** Create one knowledge file for each topic, and one proposal file for each agent affected. Mark each one "Draft."
+7. **Write:** Create one knowledge file for each topic, and one proposal file for each agent affected. Mark each one "Draft" until {{OWNER_NAME}} approves it. Approval also lets you replace "Draft" with the approval date, and nothing else.
 8. **Report:** List the files, the agents they are for, the open questions, the conflicts, and the topics that need more material.
 
 ## What Goes in Each File
