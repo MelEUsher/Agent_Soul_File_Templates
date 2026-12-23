@@ -228,7 +228,7 @@ A few details matter here:
 openclaw agents list --bindings
 ```
 
-OpenClaw still sends messages to its `main` agent until you route them to another one.
+In this list, the agent marked `(default)` gets any message that you have not routed to another agent. In a new setup, that is usually `main`. If no agent is marked, those messages may not reach anyone. To send messages to a different agent, follow OpenClaw's guide to [agent bindings](https://docs.openclaw.ai/concepts/agent-bindings).
 
 OpenClaw allows agents to message each other by default. To limit that to certain agents, set `tools.agentToAgent.allow` in `~/.openclaw/openclaw.json`:
 
