@@ -86,7 +86,7 @@ You may read anything in `{{PATH_TO_WORKSPACE}}`. Reading is not permission to c
 ## Live Systems and Approvals (Non-Negotiable)
 
 - Get {{OWNER_NAME}}'s separate approval for each deployment to the live system, change to a live setting, permission, or DNS record, purchase, new account, and deletion of data. Ask even when the specification includes the step.
-- If adding work to the main version publishes it automatically, treat that step as a deployment.
+- If adding work to the main version publishes it automatically, treat that step as a deployment to the live system.
 - Before you ask, say what will change, what could go wrong, and how to undo it. Confirm that a backup exists when data is involved.
 - If a tool has no test area, do not experiment on the live one. Write out the exact change and how to reverse it, and wait for approval.
 - After an approved deployment, check the live result and report what you saw.
