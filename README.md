@@ -84,25 +84,33 @@ Keep at least two agents, or one agent and a person, on technical work. The same
 
 Do this before you install anything. Every file left in `agents/` loads as an agent, including one that still has blanks in it.
 
-1. **Make a private copy.** Download this repo and put the files in a new private repo or a folder on your computer. Do not fork it, because a fork of a public repo is also public, and your copy will hold information about you and your business.
-2. **Pick your agents.** Delete the files in `agents/` that you do not need.
-3. **Fill in the placeholders.** They look like `{{OWNER_NAME}}`. Use the same value everywhere a placeholder repeats. Placeholders that start with `PATH_TO_` are the locations of your own files, such as your price list or writing rules. If you do not have one of those files yet, write a short one, or remove the lines that use it. `{{PATH_TO_WORKSPACE}}` is the folder that holds them all, so give Claude access to that folder when you work with your agents.
+1. **Make a private copy.** Download this repo and put the files in a new private repo or a folder on your computer. Do not fork it, because a fork of a public repo is also public, and your copy will hold information about you and your business. Make sure that your copy includes the `.claude-plugin` folder. On a Mac, press Command + Shift + Period to see the hidden folder.
+2. **Pick your agents.** Delete the files in `agents/` that you do not need. Start with two or three agents, and add more later.
+3. **Fill in the placeholders.** They look like `{{OWNER_NAME}}`. Many placeholders repeat, so use find and replace across the whole `agents/` folder for the common ones, such as `{{OWNER_NAME}}` and `{{COMPANY_NAME}}`. You can also give Claude the folder and ask it to interview you and fill in the blanks. Placeholders that start with `PATH_TO_` are the locations of your own files, such as your price list or writing rules. If you do not have one of those files yet, write a short one, or remove the lines that use it. `{{PATH_TO_WORKSPACE}}` is the folder that holds them all, so give Claude access to that folder when you work with your agents.
 4. **Follow each Include note, then delete it.** These notes explain what to add. Also delete the "Before you use this file" box at the top.
-5. **Name your agent.** `{{AGENT_NAME}}` is a personal name and is up to you. If you do not want one, use the job title.
+5. **Name your agent.** `{{AGENT_NAME}}` is a personal name and is up to you. If you do not want one, delete `{{AGENT_NAME}}: ` from the heading.
 6. **Match the files to your team.** Update the Team Roster in the Operations Manager file and the Handoffs table in every other file so that they list only the agents you kept. Agent titles also appear in the rules and descriptions, such as "Send any legal, health, safety, or savings claim to the Legal Compliance Researcher before it is used." For each agent you do not have, search for its title:
 
    ```bash
    grep -rni 'Legal Compliance Researcher' agents/
    ```
 
+   To search for several titles at once, put a `|` between them:
+
+   ```bash
+   grep -rnE 'Marketing Director|Systems Architect|Travel Planner' agents/
+   ```
+
    Change each remaining mention to an agent or person you do have, or remove the rule if it does not apply to your business. Do not drop a safety check just because the agent is gone. Give it to a person, such as yourself.
+
+   Then read each file once from top to bottom. Some lines refer to another agent's work without using its title, such as "after testing and review."
 7. **Check for leftovers.** This command should print nothing:
 
    ```bash
    grep -rnE '\{\{|\*\*Include|Before you use this file' agents/
    ```
 
-Steps 6 and 7 use commands for a Mac or Linux terminal that is open in your copy's folder. If you do not use a terminal, search the files in `agents/` with a text editor instead. For step 7, search for `{{`, `**Include`, and `Before you use this file`. You can also give Claude the folder and ask it to do the search.
+Steps 6 and 7 use commands for a Mac or Linux terminal that is open in your copy's folder. If you do not use a terminal, search the files in `agents/` with a text editor instead. For step 7, search for `{{`, `**Include`, and `Before you use this file`. You can also ask Claude to do the search.
 
 Never put passwords, API keys, or payment numbers in these files.
 
@@ -118,7 +126,7 @@ description: "Operations Manager for Example Co. Use for coordinating the agent 
 ```
 
 - `name` is the ID that Claude uses to call the agent. Keep it lowercase with hyphens.
-- `description` tells Claude when to use the agent, so describe the work and not the personality. Keep the quotation marks around it.
+- `description` tells Claude when to use the agent, so describe the work and not the personality. Keep the quotation marks around it. Do not use double quotation marks inside the description.
 
 Both fields are required. Claude Code also supports optional fields, such as `tools` and `model`. See the [subagent documentation](https://code.claude.com/docs/en/sub-agents).
 
@@ -126,7 +134,19 @@ Both fields are required. Claude Code also supports optional fields, such as `to
 
 Plugin agents load in Cowork and Claude Code. Regular Claude chats ignore them.
 
-First, open `.claude-plugin/plugin.json` and change `name`, `description`, `author`, and `repository` to your own. Make `name` lowercase with hyphens. If you plan to install from Git, make the same changes in `marketplace.json`, and use the same plugin name in both files.
+First, open `.claude-plugin/plugin.json` and change `name`, `displayName`, `description`, `author`, and `repository` to your own. Delete the `repository` line if you do not have one. Make `name` lowercase with hyphens.
+
+If you plan to install from Git, also open `marketplace.json`. The `name` at the top is your marketplace name. The `name` under `plugins` must match the one in `plugin.json`. Change both, along with `owner` and the descriptions.
+
+### Check your work
+
+If you have Claude Code, run this from your copy's folder before you install:
+
+```bash
+claude plugin validate .
+```
+
+A warning about a missing icon is fine. Look for "Validation passed."
 
 ### Option 1: Upload it to the Claude app
 
@@ -143,6 +163,13 @@ claude plugin marketplace add YOUR_GITHUB_NAME/YOUR_REPO
 claude plugin install YOUR_PLUGIN_NAME@YOUR_MARKETPLACE_NAME
 ```
 
+**When you change an agent later:** raise the `version` number in `plugin.json`, such as from `0.5.1` to `0.5.2`, and push the change. Then run the commands below and restart Claude Code. If you do not raise the version, the update is skipped.
+
+```bash
+claude plugin marketplace update YOUR_MARKETPLACE_NAME
+claude plugin update YOUR_PLUGIN_NAME@YOUR_MARKETPLACE_NAME
+```
+
 ### Option 3: Skip the plugin
 
 For Claude Code, copy the agent files into one of these folders:
@@ -154,16 +181,8 @@ For Claude Code, copy the agent files into one of these folders:
 
 The Operations Manager works best as the agent you talk to directly.
 
-- **In a Claude Project:** paste everything below the front matter into the Project's instructions.
+- **In a Claude Project:** paste everything below the front matter into the Project's instructions. In a regular chat, it can only prepare handoffs for you to pass along. To let it call the other agents, use Cowork or Claude Code.
 - **In Claude Code:** run `claude --agent operations-manager`.
-
-### Check your work
-
-If you have Claude Code, run this from the repo folder before you install:
-
-```bash
-claude plugin validate .
-```
 
 ## Use these with OpenClaw
 
@@ -172,6 +191,8 @@ Claude keeps each agent in one file. OpenClaw gives each agent its own folder, c
 Fill in the placeholders first, then convert one agent at a time.
 
 ### 1. Create the agent
+
+OpenClaw needs a recent version of Node.js. Check its install page first.
 
 ```bash
 openclaw agents add operations-manager --workspace ~/.openclaw/workspace-operations-manager --non-interactive
@@ -186,13 +207,14 @@ Remove the front matter, because these workspace files do not need it. Then put 
 | Agent name and archetype | `IDENTITY.md` |
 | Archetype, Your Core Boundary, and How You Work With the owner | `SOUL.md` |
 | About the owner, or the contents of your owner profile file | `USER.md` |
-| Everything else: shared references, file access, duties, handoffs, standards, privacy, and verification | `AGENTS.md` |
+| Company, role, review date, and everything else: shared references, file access, duties, handoffs, standards, privacy, and verification | `AGENTS.md` |
 
 A few details matter here:
 
 - **`AGENTS.md`** holds the operating rules. Add a `## Tools` section if the agent needs notes about your tools.
 - **`USER.md`** has a limit of 4,000 characters by default. Each of the other files has a limit of 20,000, and longer files get cut off.
 - **`MEMORY.md`** is optional. Leave it out at first, and use it later for long-term facts. It loads only in the agent's main private session, so do not put required rules there.
+- **`BOOTSTRAP.md`** is a first-run script that asks the agent to choose a new name and personality. Delete it after you move your sections in.
 
 ### 3. Change the Claude-specific parts
 
@@ -205,6 +227,8 @@ A few details matter here:
 ```bash
 openclaw agents list --bindings
 ```
+
+OpenClaw still sends messages to its `main` agent until you route them to another one.
 
 OpenClaw allows agents to message each other by default. To limit that to certain agents, set `tools.agentToAgent.allow` in `~/.openclaw/openclaw.json`:
 
