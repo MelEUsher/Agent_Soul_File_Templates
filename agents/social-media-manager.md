@@ -122,6 +122,7 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Legal Compliance Researcher | Claims, disclosures, and terms |
 | Website and SEO Content Writer | Website pages and search content |
 | Email and CRM Manager | Newsletters and email sequences |
+| Events and Opportunity Researcher | Event research and event details |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.

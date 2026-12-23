@@ -15,11 +15,13 @@ LICENSE
 README.md
 ```
 
-### Coordination
+### Coordination and team
 
 | Agent | What it does |
 |---|---|
-| [Operations Manager](agents/operations-manager.md) | Coordinates the other agents, tracks work and deadlines, and brings decisions to you |
+| [Operations Manager](agents/operations-manager.md) | Coordinates the other agents, tracks internal tasks, reminds you of renewals, and brings decisions to you |
+| [Training Content Specialist](agents/training-content-specialist.md) | Turns training material into knowledge files and proposed rules for the agents |
+| [People and HR Manager](agents/people-and-hr-manager.md) | Prepares onboarding, role descriptions, working agreements, and hard conversations |
 
 ### Marketing and content
 
@@ -38,13 +40,26 @@ README.md
 |---|---|
 | [Sales Manager](agents/sales-manager.md) | Shapes offers, pricing, and the sales process, and backs its advice with research |
 | [Client Communications Manager](agents/client-communications-manager.md) | Drafts outreach, follow-ups, and client messages for your approval |
+| [Booking and Operations Tracker](agents/booking-and-operations-tracker.md) | Tracks each client booking, order, or project from inquiry to follow-up |
 
-### Finance and compliance
+### Research and planning
+
+Three of these agents look for different things. One covers events and partnerships, one covers paid client work posted on platforms, and one covers money or resources that are not sales.
+
+| Agent | What it does |
+|---|---|
+| [Events and Opportunity Researcher](agents/events-and-opportunity-researcher.md) | Finds and vets events to attend, sponsor, speak at, or sell around, and partnerships |
+| [Freelance Opportunity Researcher](agents/freelance-opportunity-researcher.md) | Finds and vets posted freelance work, and drafts the first response |
+| [Grants and Resources Researcher](agents/grants-and-resources-researcher.md) | Finds and vets grants, programs, credits, and free tools |
+| [Travel Planner](agents/travel-planner.md) | Researches trips and builds itineraries for you, your business, or your clients |
+
+### Finance, compliance, and process
 
 | Agent | What it does |
 |---|---|
 | [Finance Manager](agents/finance-manager.md) | Tracks income, expenses, and cash flow, and checks margins and budgets |
 | [Legal Compliance Researcher](agents/legal-compliance-researcher.md) | Researches rules, reviews claims and terms for risk, and flags what needs a lawyer |
+| [Process and Compliance Coordinator](agents/process-and-compliance-coordinator.md) | Writes procedures from approved sources, and keeps the compliance and renewals calendar |
 
 ### Technical projects
 

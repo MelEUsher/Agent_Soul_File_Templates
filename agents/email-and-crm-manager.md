@@ -127,6 +127,7 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Technical Research and Review Lead | Tool research and technical setup questions |
 | Software Developer | Building or fixing connections between the CRM, the email tool, and the website |
 | Affiliate Marketing Manager | Affiliate links and disclosures |
+| Booking and Operations Tracker | Status and deadlines for client bookings, orders, and projects |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.

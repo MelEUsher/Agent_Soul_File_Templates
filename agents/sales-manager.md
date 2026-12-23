@@ -135,6 +135,10 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Website and SEO Content Writer | Website pages and search content |
 | Affiliate Marketing Manager | Affiliate programs and placements |
 | Client Discovery Specialist | Detailed needs for an agreed project, before it is designed |
+| Booking and Operations Tracker | Status and deadlines for agreed client work |
+| Events and Opportunity Researcher | Event and partnership research |
+| Travel Planner | Trip research and itineraries |
+| Freelance Opportunity Researcher | Finding and vetting posted freelance work |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.

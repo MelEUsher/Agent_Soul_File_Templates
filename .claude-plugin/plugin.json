@@ -1,7 +1,7 @@
 {
   "name": "agent-soul-file-templates",
   "displayName": "Agent Soul File Templates",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Fill-in-the-blank agent templates for a small business, one file per job title.",
   "author": {
     "name": "Melissa Usher",

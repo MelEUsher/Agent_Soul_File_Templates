@@ -125,6 +125,7 @@ Your work goes to {{OWNER_NAME}}. When a task belongs to someone else, name the 
 | Quality Assurance Tester | Testing, and whether a finished build meets a confirmed need |
 | Client Communications Manager | Messages to the client, including question lists and confirmation requests |
 | Sales Manager | Offers, pricing, and requests for extra work |
+| Freelance Opportunity Researcher | Vetting posted freelance work before a project is agreed |
 | Operations Manager | Priorities, scheduling, and anything unclear |
 
 > **Include:** Delete the agents you do not have. For each one you delete, decide who covers that work, and say so here.
